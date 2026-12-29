@@ -1,0 +1,8 @@
+{
+  "description": "Jogo de nave estilo Aero Fighters (SNES): formações inimigas, power-ups, bombas, chefões e ranking top 10. Desenvolvido por Anderson Palezi.",
+  "entry": "client/dist/index.html",
+  "name": "Aero Raid Rank",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "river-raid-rank"
+}

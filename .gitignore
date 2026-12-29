@@ -1,0 +1,29 @@
+# Dependências instaladas
+node_modules/
+.bun-cache/
+
+# Banco de dados do ranking (dados dos jogadores, não código)
+app.db
+app.db-wal
+app.db-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Arquivos gerados pelo build
+client/dist/
+server/dist/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+audits/
+*.tsbuildinfo
+*.tsbuildinfo.client
+*.tsbuildinfo.server
+
+# Ícone binário e anotações internas da plataforma
+icon.webp
+.xmds-icon
+AGENTS.md
+DATA-PLAN.md
+.harness/
